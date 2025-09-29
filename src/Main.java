@@ -49,11 +49,11 @@ class Account {
         }
     }
 }
-public class Main {
+public class BankAccountSimulation {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        // Create account
+        
         System.out.print("Enter account holder name: ");
         String name = sc.nextLine();
         System.out.print("Enter initial deposit: ");
@@ -61,7 +61,7 @@ public class Main {
 
         Account account = new Account(name, initialDeposit);
 
-        // Menu-driven system
+        
         while (true) {
             System.out.println("\n--- Bank Menu ---");
             System.out.println("1. Deposit");
